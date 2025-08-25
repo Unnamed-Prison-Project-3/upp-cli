@@ -1,7 +1,7 @@
 # ⚡ upp-cli
 
 ### 📋 About Script  
-upp-cli is a next-gen command line interface designed for FiveM development.  
+upp-cli is a command line interface designed for FiveM development.  
 With a sleek interactive menu and powerful tools, it handles migrations, seeding, versioning, and environment management — all in one place.  
 Lightweight, fast, and easy to use, upp-cli improves development workflows and boosts team efficiency by leveraging **Drizzle Kit** for easier migrations and persistent schema definitions.
 
