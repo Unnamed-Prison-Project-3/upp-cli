@@ -170,9 +170,4 @@ Licensed under the **MIT License**.
 This CLI was originally developed for a private project and released publicly for teams who may benefit.  
 Support is limited and available only via [GitHub Issues](https://github.com/Unnamed-Prison-Project-3/upp-cli/issues).
 
-<div align="center" style="margin-top: 2rem; padding: 2rem 0; font-size: 1.25rem; font-weight: 500; color: #6366f1; background: linear-gradient(90deg, #f0f4ff 0%, #f9fafb 100%); border-radius: 1rem; box-shadow: 0 4px 24px 0 rgba(99,102,241,0.08);">
-  <span style="margin-right: 0.5rem;">
-    <svg width="24" height="24" fill="none" style="vertical-align: middle;" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#e11d48"/></svg>
-  </span>
-  Made for developers who prefer automation over repetition.
-</div>
+<p align="center">❤️ Made for developers who prefer automation over repetition.</p>
