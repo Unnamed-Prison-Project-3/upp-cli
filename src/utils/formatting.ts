@@ -1,0 +1,9 @@
+export const RED = "\x1b[31m";
+export const RED_BG = "\x1b[41m";
+export const GREEN = "\x1b[32m";
+export const GREEN_BG = "\x1b[42m";
+export const YELLOW = "\x1b[33m";
+export const YELLOW_BG = "\x1b[43m";
+export const BLUE = "\x1b[34m";
+export const BLUE_BG = "\x1b[44m";
+export const RESET = "\x1b[0m";

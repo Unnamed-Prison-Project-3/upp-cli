@@ -1,0 +1,26 @@
+{
+  "name": "upp-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "db:push": "npx drizzle-kit push",
+    "db:generate": "npx drizzle-kit generate"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "cli-progress": "^3.12.0",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.44.4",
+    "inquirer": "^9.3.7",
+    "mysql2": "^3.14.3"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^22.5.0",
+    "drizzle-kit": "^0.31.4",
+    "tsx": "^4.20.4",
+    "typescript": "^5.5.4"
+  }
+}
